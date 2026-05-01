@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Runtime databases and local state
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+db.local.json
+
+# Logs and generated exports
+logs/
+exports/*.json
+coverage/
+.nyc_output/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log

@@ -1,0 +1,28 @@
+{
+  "name": "swimbangar-online-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Swim Bangar online multi-device app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "export:postgres": "node scripts/export-sqlite-to-postgres-json.js",
+    "start:sqlite": "node server.js",
+    "lint:config": "node -e \"const { closeDb } = require('./lib/store'); require('./lib/security'); require('./lib/validators'); Promise.resolve(closeDb()).then(() => console.log('config ok')).catch((error) => { console.error(error); process.exit(1); })\"",
+    "start:postgres": "DB_PROVIDER=postgres node server.js",
+    "test:unit": "node --test tests/security.test.js tests/validators.test.js",
+    "test:integration": "node --test tests/api.integration.test.js",
+    "healthcheck": "node scripts/healthcheck.js",
+    "test:ci": "npm run lint:config && npm test && npm run test:integration"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1",
+    "pdfkit": "^0.15.0",
+    "exceljs": "^4.4.0"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

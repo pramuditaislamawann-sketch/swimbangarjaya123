@@ -1,0 +1,281 @@
+{
+  "accounts": {
+    "admin": {
+      "username": "admin",
+      "password": {
+        "hash": "529eb015cd4461f0fe6de4c99820bd09de711838f884763e7db18c83d38df1ffea1284ad9a378736e00e18d2e6112cf80f38947fc04b42704a2beebc1327fb8a",
+        "salt": "a89be16132300c1df2f1868e1eeb73b5",
+        "iterations": 120000,
+        "digest": "sha256"
+      },
+      "name": "Admin Swim Bangar"
+    },
+    "coaches": [
+      {
+        "id": "C001",
+        "username": "dimas",
+        "password": {
+          "hash": "1a08cda3be6b1a0ed501403fc225d40ee1392cd9f8bbc9e1fd4a213075f73ad460fbcfba57f752047fc123e68de0e6d3bf9f99a057ec0a566a9ee33adbcdb1c0",
+          "salt": "8b36561b6dfe17c8cdfc04bfe8e88fb9",
+          "iterations": 120000,
+          "digest": "sha256"
+        },
+        "name": "Coach Dimas",
+        "assignedStudentIds": [
+          "SB001"
+        ]
+      },
+      {
+        "id": "C002",
+        "username": "nanda",
+        "password": {
+          "hash": "bb6cd001a1c73de4e4df18de874fd42daec160082c63cc0a211722b8947cd2ccece36630c6ac49468c720b4f052f1d0d34f33a38e38edab90aedcc3e22aed53f",
+          "salt": "3321526ddc3dca8e667ee330950b4bac",
+          "iterations": 120000,
+          "digest": "sha256"
+        },
+        "name": "Coach Nanda",
+        "assignedStudentIds": [
+          "SB002"
+        ]
+      }
+    ],
+    "finance": {
+      "id": "FIN001",
+      "username": "finance",
+      "password": "finance123",
+      "name": "Finance Swim Bangar",
+      "status": "Aktif"
+    }
+  },
+  "students": [
+    {
+      "id": "SB001",
+      "username": "alya",
+      "password": {
+        "hash": "b6f26f4461136ba5aa354dc9ef34d835219dc1d01cab033ed662e38c621a1618463c8d27b124bad4573283df1084377f795ac192e60907e6b1a3f4cd4fbffa8f",
+        "salt": "141abee941c8c3e483c768d3691135b3",
+        "iterations": 120000,
+        "digest": "sha256"
+      },
+      "name": "Alya Putri",
+      "level": "Pemula",
+      "status": "Aktif",
+      "coach": "Coach Dimas",
+      "parent": "Ibu Rani",
+      "phone": "0853-5586-5886",
+      "address": "Setiabudi, Bandung",
+      "joinDate": "2026-01-12",
+      "pool": "Kolam Setiabudi, Bandung",
+      "packageName": "Private 8x per bulan",
+      "monthlyFee": 850000,
+      "notes": "Masih perlu adaptasi air di awal sesi.",
+      "schedule": [
+        {
+          "id": 1,
+          "day": "Rabu",
+          "time": "16.00 - 17.00",
+          "focus": "Teknik kaki dasar",
+          "pool": "Kolam Setiabudi"
+        },
+        {
+          "id": 2,
+          "day": "Sabtu",
+          "time": "08.00 - 09.00",
+          "focus": "Pernapasan & meluncur",
+          "pool": "Kolam Setiabudi"
+        }
+      ],
+      "attendance": [
+        {
+          "id": 1,
+          "date": "2026-04-01",
+          "status": "Hadir",
+          "coachNote": "Berani masuk kolam sendiri."
+        }
+      ],
+      "programs": [
+        {
+          "id": 1,
+          "name": "Water Confidence",
+          "target": "Berani masuk air mandiri",
+          "done": 100
+        },
+        {
+          "id": 2,
+          "name": "Floating & Glide",
+          "target": "Meluncur 5 meter",
+          "done": 80
+        }
+      ],
+      "development": [
+        {
+          "id": 1,
+          "date": "2026-04-01",
+          "title": "Adaptasi air",
+          "note": "Sudah lebih berani masuk air tanpa pegangan."
+        }
+      ],
+      "payments": [
+        {
+          "id": 1,
+          "month": "April 2026",
+          "amount": 850000,
+          "status": "Menunggu",
+          "method": "-"
+        }
+      ],
+      "notifications": [
+        {
+          "id": 1,
+          "type": "Jadwal",
+          "message": "Latihan berikutnya Sabtu 08.00 di Kolam Setiabudi."
+        }
+      ],
+      "trainingCategory": "privat"
+    },
+    {
+      "id": "SB002",
+      "username": "rafi",
+      "password": {
+        "hash": "385ec5c946c35cfb65c832e8c4436cf8ee555158c7f36c2807437d5723cd67163ecb5a068b095f7d7b06c89be878a48d7921ca6b7534e42190af58c9225b2bb7",
+        "salt": "089a34601b19a26d9d0c50466d53e1eb",
+        "iterations": 120000,
+        "digest": "sha256"
+      },
+      "name": "Rafi Akbar",
+      "level": "Menengah",
+      "status": "Aktif",
+      "coach": "Coach Nanda",
+      "parent": "Bapak Arif",
+      "phone": "0853-5586-5886",
+      "address": "Ciumbuleuit, Bandung",
+      "joinDate": "2026-02-05",
+      "pool": "Kolam Ciumbuleuit, Bandung",
+      "packageName": "Group 8x per bulan",
+      "monthlyFee": 550000,
+      "notes": "Sudah cukup percaya diri, fokus endurance.",
+      "schedule": [
+        {
+          "id": 1,
+          "day": "Kamis",
+          "time": "16.00 - 17.00",
+          "focus": "Freestyle endurance",
+          "pool": "Kolam Ciumbuleuit"
+        }
+      ],
+      "attendance": [
+        {
+          "id": 1,
+          "date": "2026-04-02",
+          "status": "Hadir",
+          "coachNote": "Ritme napas makin konsisten."
+        }
+      ],
+      "programs": [
+        {
+          "id": 1,
+          "name": "Freestyle Technique",
+          "target": "Teknik lengan stabil",
+          "done": 90
+        }
+      ],
+      "development": [
+        {
+          "id": 1,
+          "date": "2026-04-02",
+          "title": "Pernapasan",
+          "note": "Teknik ambil napas kanan-kiri makin konsisten."
+        }
+      ],
+      "payments": [
+        {
+          "id": 1,
+          "month": "April 2026",
+          "amount": 550000,
+          "status": "Lunas",
+          "method": "Transfer"
+        }
+      ],
+      "notifications": [
+        {
+          "id": 1,
+          "type": "Pembayaran",
+          "message": "Pembayaran April 2026 sudah diterima."
+        }
+      ],
+      "trainingCategory": "grup"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "a30c8bfc9c053b495d940955c9aa00243c1f17e03935b522",
+      "role": "admin",
+      "userId": "admin",
+      "createdAt": "2026-04-10T15:52:44.136Z",
+      "expiresAt": "2026-04-17T15:52:44.136Z"
+    }
+  ],
+  "loginAttempts": {},
+  "meta": {
+    "migratedAt": "2026-04-10T15:52:00.963Z",
+    "storage": "json-file",
+    "invoiceSettings": {
+      "companyName": "SWIM BANGAR",
+      "companyTagline": "Program Kursus Renang Siswa & Dewasa",
+      "companyAddress": "Bandung, Indonesia",
+      "companyEmail": "Swimbangar@gmail.com",
+      "companyPhone": "0853-5586-5886",
+      "bankName": "",
+      "bankAccountNumber": "",
+      "bankAccountName": "",
+      "footerNote": "Invoice ini sah, dibuat otomatis oleh sistem Swim Bangar, dan dapat digunakan sebagai bukti pembayaran resmi."
+    }
+  },
+  "finance": {
+    "coachEarnings": [
+      {
+        "id": "CE001",
+        "coachId": "C001",
+        "coachName": "Coach Dimas",
+        "month": "April 2026",
+        "amount": 400000,
+        "status": "Belum Dibayar",
+        "createdAt": "2026-04-05T09:00:00.000Z",
+        "paidAt": null,
+        "notes": "Fee sesi privat minggu 1-2"
+      }
+    ],
+    "transactions": [
+      {
+        "id": "TRX001",
+        "type": "Pendapatan",
+        "category": "Uang les murid",
+        "description": "Pembayaran Alya Putri",
+        "amount": 850000,
+        "date": "2026-04-01",
+        "createdAt": "2026-04-01T08:00:00.000Z"
+      },
+      {
+        "id": "TRX002",
+        "type": "Pengeluaran",
+        "category": "Operasional",
+        "description": "Sewa kolam latihan",
+        "amount": 300000,
+        "date": "2026-04-02",
+        "createdAt": "2026-04-02T08:00:00.000Z"
+      }
+    ]
+  },
+  "invoiceSettings": {
+    "companyName": "SWIM BANGAR",
+    "companyTagline": "Program Kursus Renang Siswa & Dewasa",
+    "companyAddress": "Bandung, Indonesia",
+    "companyEmail": "Swimbangar@gmail.com",
+    "companyPhone": "0853-5586-5886",
+    "bankName": "",
+    "bankAccountNumber": "",
+    "bankAccountName": "",
+    "footerNote": "Invoice ini sah, dibuat otomatis oleh sistem Swim Bangar, dan dapat digunakan sebagai bukti pembayaran resmi."
+  }
+}

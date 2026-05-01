@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: swimbangar-online-app
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: NODE_ENV
+        value: production
+      - key: DB_PROVIDER
+        value: postgres
+      - key: PGSSL
+        value: require
+      - key: DATABASE_URL
+        sync: false
